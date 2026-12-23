@@ -1,26 +1,99 @@
 @import "tailwindcss";
 
+@theme {
+  --color-emerald-night: #092B26;
+  --color-emerald-card: #123B33;
+  --color-silk-beige: #E9DDC7;
+  --color-silk-muted: #C6BDA9;
+  --color-silk-hover: #F5EBDD;
+  --color-antique-gold: #C3A469;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #092B26;
+  --foreground: #E9DDC7;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+/* Bento cards */
+.bento-card {
+  background-color: #123B33;
+  border: 1px solid rgba(233, 221, 199, 0.10);
+  border-radius: 24px;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Beige cards */
+.bento-card.bg-silk-beige {
+  background-color: #E9DDC7;
+}
+
+/* Gold hover effect */
+.bento-card:hover {
+  border-color: rgba(195, 164, 105, 0.5);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Hero gradient */
+.hero-card {
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(195, 164, 105, 0.10),
+      transparent 65%
+    ),
+    #123B33;
+}
+
+/* Entrance animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: fade-in-up 0.65s ease both;
+}
+
+.delay-1 {
+  animation-delay: 0.1s;
+}
+
+.delay-2 {
+  animation-delay: 0.2s;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    animation: none;
+  }
+
+  .bento-card {
+    transition: none;
+  }
 }

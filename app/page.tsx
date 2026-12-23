@@ -1,117 +1,295 @@
+import Image from "next/image";
+
+import {
+  FaLinkedin as Linkedin,
+  FaGithub as Github,
+  FaInstagram as Instagram
+} from "react-icons/fa";
+
+import {
+  Mail,
+  ArrowUpRight
+} from "lucide-react";
+
+import Typewriter from "./components/Typewriter";
+
 export default function Home() {
   return (
-    <main className="min-h-screen bg-zinc-950 text-white">
-      <div className="mx-auto max-w-6xl px-6 py-10">
+    <main
+      id="home"
+      className="mx-auto max-w-6xl px-5 pb-12 pt-10 sm:px-8"
+    >
+      {/* Introduction */}
+      <section className="grid gap-4 md:grid-cols-3">
 
-        {/* Navigation */}
-        <nav className="flex items-center justify-between">
-          <a href="#" className="text-xl font-bold">
-            NFJ.
-          </a>
+        <div className="bento-card hero-card reveal flex flex-col justify-center p-8 md:col-span-2 md:p-12">
 
-          <div className="flex gap-6 text-sm text-zinc-400">
-            <a href="#about" className="hover:text-white">
-              About
-            </a>
-            <a href="#projects" className="hover:text-white">
-              Projects
-            </a>
-          </div>
-        </nav>
-
-        {/* Introduction */}
-        <section className="py-24">
-          <p className="mb-4 text-emerald-400">
-            Year 2 Business Analytics Student
+          <p className="mb-6 text-sm font-medium text-antique-gold">
+            Business Analytics
           </p>
 
-          <h1 className="text-5xl font-bold tracking-tight md:text-7xl">
-            Hi, I'm Neo Fu Jie.
+          <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
+            Hi, I'm
+            <span className="block text-antique-gold">
+              Neo Fu Jie.
+            </span>
           </h1>
 
-          <p className="mt-6 max-w-2xl text-xl leading-relaxed text-zinc-400">
+          <div className="mt-4 min-h-[64px]">
+            <Typewriter />
+          </div>
+
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-silk-muted">
             I'm passionate about leveraging data and technology
             to solve real-world problems and create meaningful impact.
           </p>
 
-          <a
-            href="#projects"
-            className="mt-8 inline-block rounded-xl bg-emerald-400 px-6 py-3 font-medium text-black transition hover:bg-emerald-300"
-          >
-            Explore my work
-          </a>
-        </section>
-
-        {/* About Me */}
-        <section id="about" className="mb-16">
-          <div className="grid gap-4 md:grid-cols-3">
-
-            <div className="rounded-2xl bg-zinc-900 p-8 md:col-span-2">
-              <h2 className="mb-4 text-2xl font-bold">
-                About Me
-              </h2>
-
-              <p className="leading-relaxed text-zinc-400">
-                I'm a Year 2 Business Analytics student
-                interested in the intersection of data, business
-                and technology. I enjoy exploring how data-driven
-                insights can address real-world challenges.
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-emerald-400 p-8 text-zinc-950">
-              <p className="text-sm font-medium">Currently studying</p>
-
-              <h2 className="mt-3 text-3xl font-bold">
-                Business Analytics
-              </h2>
-
-              <p className="mt-2">Year 2 Undergraduate</p>
-            </div>
-
-            <div className="rounded-2xl bg-zinc-900 p-8">
-              <h3 className="text-xl font-bold">Data</h3>
-              <p className="mt-3 text-zinc-400">
-                Turning information into meaningful insights.
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-zinc-900 p-8">
-              <h3 className="text-xl font-bold">Technology</h3>
-              <p className="mt-3 text-zinc-400">
-                Exploring tools and solutions to complex problems.
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-zinc-900 p-8">
-              <h3 className="text-xl font-bold">Business</h3>
-              <p className="mt-3 text-zinc-400">
-                Connecting analytical insights with practical decisions.
-              </p>
-            </div>
-
+          <div className="mt-8">
+            <a
+              href="#projects"
+              className="inline-flex rounded-xl bg-silk-beige px-6 py-3 font-semibold text-emerald-night transition hover:bg-silk-hover"
+            >
+              Explore my work
+            </a>
           </div>
-        </section>
 
-        {/* Projects */}
-        <section id="projects" className="mb-16">
-          <h2 className="mb-6 text-3xl font-bold">
+        </div>
+
+        {/* Profile Photograph */}
+        <div className="bento-card reveal delay-1 relative min-h-[320px] overflow-hidden">
+
+          <Image
+            src="/profile.jpg"
+            alt="Portrait of Neo Fu Jie"
+            fill
+            sizes="(max-width: 768px) 100vw, 400px"
+            className="object-cover"
+          />
+
+        </div>
+
+      </section>
+
+      {/* About Me */}
+      <section
+        id="about"
+        className="mt-4 grid scroll-mt-28 gap-4 md:grid-cols-3"
+      >
+
+        {/* Education Card */}
+        <div className="bento-card reveal delay-1 bg-silk-beige p-8 text-emerald-night">
+
+          <p className="text-sm font-medium">
+            Currently studying
+          </p>
+
+          <h2 className="mt-6 text-4xl font-bold">
+            Year 2
+          </h2>
+
+          <p className="mt-2 text-xl">
+            Business Analytics
+          </p>
+
+        </div>
+
+        {/* About Card */}
+        <div className="bento-card reveal delay-2 p-8 md:col-span-2">
+
+          <h2 className="text-2xl font-semibold">
+            About me
+          </h2>
+
+          <p className="mt-4 leading-relaxed text-silk-muted">
+            As a Business Analytics undergraduate, I'm interested
+            in understanding how data, business and technology
+            come together to solve complex challenges.
+          </p>
+
+          <p className="mt-4 leading-relaxed text-silk-muted">
+            My goal is to develop practical, data-driven solutions
+            that translate information into meaningful decisions.
+          </p>
+
+        </div>
+
+        {/* Interests */}
+        <div className="bento-card reveal p-8">
+
+          <h3 className="text-xl font-semibold text-antique-gold">
+            Data
+          </h3>
+
+          <p className="mt-3 leading-relaxed text-silk-muted">
+            Exploring patterns and turning information into
+            meaningful insights.
+          </p>
+
+        </div>
+
+        <div className="bento-card reveal delay-1 p-8">
+
+          <h3 className="text-xl font-semibold text-antique-gold">
+            Technology
+          </h3>
+
+          <p className="mt-3 leading-relaxed text-silk-muted">
+            Exploring digital tools and building practical
+            solutions to real-world challenges.
+          </p>
+
+        </div>
+
+        <div className="bento-card reveal delay-2 p-8">
+
+          <h3 className="text-xl font-semibold text-antique-gold">
+            Business
+          </h3>
+
+          <p className="mt-3 leading-relaxed text-silk-muted">
+            Connecting analytical insights with better
+            business decisions.
+          </p>
+
+        </div>
+
+      </section>
+
+      {/* Projects */}
+      <section id="projects" className="mt-4 scroll-mt-28">
+
+        <div className="bento-card reveal p-8 md:p-10">
+
+          <h2 className="text-3xl font-bold">
             Selected Projects
           </h2>
 
-          <div className="rounded-2xl border border-dashed border-zinc-700 p-10">
-            <p className="text-zinc-400">
-              Project showcases coming soon.
-            </p>
+          <p className="mt-3 text-silk-muted">
+            My work exploring data analytics, technology
+            and business problems.
+          </p>
+
+          <div className="mt-8 rounded-xl border border-dashed border-white/10 p-8 text-silk-muted">
+            Project showcases coming soon.
           </div>
-        </section>
 
-        {/* Footer */}
-        <footer className="border-t border-zinc-800 py-8 text-sm text-zinc-500">
-          © 2026 Neo Fu Jie
-        </footer>
+        </div>
 
-      </div>
+      </section>
+      {/* Contact Section */}
+      <section id="contact" className="mt-4 scroll-mt-28">
+
+        <div className="bento-card p-8 md:p-10">
+
+          <h2 className="text-4xl font-bold tracking-tight">
+            Let's connect.
+          </h2>
+
+          <p className="mt-3 text-silk-muted">
+            Feel free to reach out about opportunities,
+            projects or just to say hello!
+          </p>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+
+            {/* LinkedIn */}
+            <a
+              href="https://www.linkedin.com/in/neofujie/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:-translate-y-1 hover:border-blue-400/50"
+            >
+              <div className="flex items-center justify-between">
+                <Linkedin size={40} className="text-blue-400" />
+                <ArrowUpRight size={24} className="text-silk-muted group-hover:text-antique-gold" />
+              </div>
+
+              <h3 className="mt-6 text-2xl font-bold">
+                LinkedIn
+              </h3>
+
+              <p className="mt-2 text-silk-muted">
+                Neo Fu Jie
+              </p>
+            </a>
+
+            {/* GitHub */}
+            <a
+              href="https://github.com/neofujie/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:-translate-y-1 hover:border-white/40"
+            >
+              <div className="flex items-center justify-between">
+                <Github size={40} />
+                <ArrowUpRight size={24} className="text-silk-muted group-hover:text-antique-gold" />
+              </div>
+
+              <h3 className="mt-6 text-2xl font-bold">
+                GitHub
+              </h3>
+
+              <p className="mt-2 text-silk-muted">
+                @neofujie
+              </p>
+            </a>
+
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/neofujie/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:-translate-y-1 hover:border-pink-400/50"
+            >
+              <div className="flex items-center justify-between">
+                <Instagram size={40} className="text-pink-400" />
+                <ArrowUpRight size={24} className="text-silk-muted group-hover:text-antique-gold" />
+              </div>
+
+              <h3 className="mt-6 text-2xl font-bold">
+                Instagram
+              </h3>
+
+              <p className="mt-2 text-silk-muted">
+                @neofujie
+              </p>
+            </a>
+
+            {/* Email */}
+            <a
+              href="mailto:neofjfj@gmail.com"
+              className="group rounded-2xl bg-silk-beige p-8 text-emerald-night transition hover:-translate-y-1 hover:bg-silk-hover"
+            >
+              <div className="flex items-center justify-between">
+                <Mail size={40} />
+                <ArrowUpRight size={24} />
+              </div>
+
+              <h3 className="mt-6 text-2xl font-bold">
+                Email
+              </h3>
+
+              <p className="mt-2 break-all text-emerald-night">
+                neofjfj@gmail.com
+              </p>
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+      {/* Footer */}
+      <footer className="mt-8 flex flex-wrap items-center justify-between gap-4 px-2 py-6 text-sm text-silk-muted">
+
+        <p>© 2026 Neo Fu Jie</p>
+
+        <a href="#home" className="transition hover:text-antique-gold">
+          Back to Top
+        </a>
+
+      </footer>
+
     </main>
   );
 }
