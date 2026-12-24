@@ -108,7 +108,7 @@ export default function Home() {
             {/* Technology tags */}
             <div className="mt-6 flex flex-wrap gap-2">
               {[
-                "AI",
+                "OpenWebUI",
                 "RAG",
                 "Docker",
                 "Ollama",
@@ -190,14 +190,14 @@ export default function Home() {
         <article className="bento-card reveal p-8">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-                <h3 className="text-2xl font-semibold text-silk-beige">
-                  Bejing Housing Market Analysis
-                </h3>
+              <h3 className="text-2xl font-semibold text-silk-beige">
+                Bejing Housing Market Analysis
+              </h3>
 
-                <p className="mt-2 text-lg text-antique-gold">
-                  Academic Project
-                </p>
-              </div>
+              <p className="mt-2 text-lg text-antique-gold">
+                Academic Project
+              </p>
+            </div>
 
             <p className="text-sm text-silk-muted">
               Jan 2026 – Apr 2026
@@ -248,6 +248,140 @@ export default function Home() {
           </div>
         </article>
       </section>
+
+      {/* Global Learning */}
+      <section id="global-learning" className="mt-12 scroll-mt-28">
+
+        <h2 className="mb-3 text-3xl font-bold text-silk-beige">
+          Global Education
+        </h2>
+
+        <p className="mb-6 text-silk-muted">
+          I seize every opportunity I get to explore new perspectives through international
+          academic experiences and cultural immersion.
+        </p>
+
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+
+          {/* Laos */}
+          <article className="bento-card reveal flex flex-col p-6">
+            <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
+              <Image
+                src="/global-learning/laos.jpg"
+                alt="National University of Laos campus"
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 350px"
+                className="object-cover"
+              />
+            </div>
+
+            <p className="text-sm font-medium text-antique-gold">
+              Laos
+            </p>
+
+            <h3 className="mt-3 text-2xl font-semibold text-silk-beige">
+              National University of Laos
+            </h3>
+
+            <p className="mt-2 font-medium text-antique-gold">
+              SFI2084: Introducing Laos 
+            </p>
+
+            <p className="mt-4 leading-relaxed text-silk-muted">
+              Examined real-world challenges alongside local
+              communities, exploring sustainability, innovation
+              and local development.
+            </p>
+
+            <p className="mt-auto pt-6 text-sm text-silk-muted">
+              May 2026
+            </p>
+
+          </article>
+
+          {/* South Korea */}
+          <article className="bento-card reveal delay-1 flex flex-col p-6">
+            <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
+              <Image
+                src="/global-learning/korea.jpg"
+                alt="Korea University campus"
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 350px"
+                className="object-cover"
+              />
+            </div>
+
+            <p className="text-sm font-medium text-antique-gold">
+              South Korea
+            </p>
+
+            <h3 className="mt-3 text-2xl font-semibold text-silk-beige">
+              Korea University
+            </h3>
+
+            <p className="mt-2 font-medium text-antique-gold">
+              Winter Exchange Programme
+            </p>
+
+            <p className="mt-4 leading-relaxed text-silk-muted">
+              Participated in a winter exchange programme,
+              experiencing a different academic and cultural
+              environment in South Korea.
+            </p>
+
+            <p className="mt-auto pt-6 text-sm text-silk-muted">
+              Dec 2025 – Jan 2026
+            </p>
+
+          </article>
+
+          {/* Canada */}
+          <article className="bento-card reveal delay-2 flex flex-col p-6">
+            <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
+              <Image
+                src="/global-learning/ottawa.jpg"
+                alt="University of Ottawa campus"
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 350px"
+                className="object-cover"
+              />
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2">
+
+              <p className="text-sm font-medium text-antique-gold">
+                Canada
+              </p>
+
+              <span className="rounded-full border border-antique-gold/30 bg-antique-gold/10 px-3 py-1 text-xs text-antique-gold">
+                Upcoming
+              </span>
+
+            </div>
+
+            <h3 className="mt-3 text-2xl font-semibold text-silk-beige">
+              University of Ottawa
+            </h3>
+
+            <p className="mt-2 font-medium text-antique-gold">
+              Student Exchange Programme
+            </p>
+
+            <p className="mt-4 leading-relaxed text-silk-muted">
+              Upcoming semester-long academic exchange at
+              the University of Ottawa in Canada.
+            </p>
+
+            <p className="mt-auto pt-6 text-sm text-silk-muted">
+              Aug 2027 – Dec 2027
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+
       {/* Contact Section */}
       <section id="contact" className="mt-4 scroll-mt-28">
         <div className="bento-card p-8 md:p-10">
