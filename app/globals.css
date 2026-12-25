@@ -10,7 +10,7 @@
 }
 
 :root {
-  --background: #092B26;
+  --background: #121212;
   --foreground: #E9DDC7;
 }
 
@@ -33,7 +33,7 @@ h2 {
 
 /* Bento cards */
 .bento-card {
-  background-color: #123B33;
+  background-color: rgba(18, 59, 51, 0.75);
   border: 1px solid rgba(233, 221, 199, 0.10);
   border-radius: 24px;
   transition:
@@ -55,12 +55,10 @@ h2 {
 /* Hero gradient */
 .hero-card {
   background:
-    radial-gradient(
-      ellipse at top right,
+    radial-gradient(ellipse at top right,
       rgba(195, 164, 105, 0.10),
-      transparent 65%
-    ),
-    #123B33;
+      transparent 65%),
+    rgba(18, 59, 51, 0.75);
 }
 
 /* Entrance animation */

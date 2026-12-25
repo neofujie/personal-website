@@ -10,6 +10,8 @@ import { Mail, ArrowUpRight } from "lucide-react";
 
 import Typewriter from "./components/Typewriter";
 
+import AnimatedLearning from "./components/AnimatedLearning";
+
 export default function Home() {
   return (
     <main
@@ -261,10 +263,22 @@ export default function Home() {
           academic experiences and cultural immersion.
         </p>
 
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <AnimatedLearning
+          className="grid gap-4 md:grid-cols-2 lg:grid-cols-3"
+          distance={40}
+          direction="vertical"
+          duration={3.0}
+          ease="power3.out"
+          initialOpacity={0}
+          animateOpacity={true}
+          scale={0.98}
+          threshold={0.1}
+          stagger={0.2}
+          once={false}
+        >
 
           {/* Laos */}
-          <article className="bento-card reveal flex flex-col p-6">
+          <article className="bento-card flex flex-col p-6">
             <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
               <Image
                 src="/global-learning/laos.jpg"
@@ -284,7 +298,7 @@ export default function Home() {
             </h3>
 
             <p className="mt-2 font-medium text-antique-gold">
-              SFI2084: Introducing Laos 
+              SFI2084: Introducing Laos
             </p>
 
             <p className="mt-4 leading-relaxed text-silk-muted">
@@ -300,7 +314,7 @@ export default function Home() {
           </article>
 
           {/* South Korea */}
-          <article className="bento-card reveal delay-1 flex flex-col p-6">
+          <article className="bento-card flex flex-col p-6">
             <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
               <Image
                 src="/global-learning/korea.jpg"
@@ -336,7 +350,7 @@ export default function Home() {
           </article>
 
           {/* Canada */}
-          <article className="bento-card reveal delay-2 flex flex-col p-6">
+          <article className="bento-card flex flex-col p-6">
             <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-xl">
               <Image
                 src="/global-learning/ottawa.jpg"
@@ -378,7 +392,7 @@ export default function Home() {
 
           </article>
 
-        </div>
+        </AnimatedLearning>
 
       </section>
 
